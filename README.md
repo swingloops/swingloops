@@ -29,6 +29,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 005     | [Ripple Interference](examples/005-ripple-interference/README.md)   | Combining circular waves, caching spatial calculations, and coloring a pixel buffer.                                                    |
 | 006 | [Domino Spiral](examples/006-domino-spiral/README.md) | Spacing tiles along a spiral, staggering their start times, and easing each fall. |
 | 007 | [Fractal Tree Bloom](examples/007-fractal-tree-bloom/README.md) | Growing a recursive tree, easing branch growth, and adding a gentle sway. |
+| 008 | [Rotating Moiré](examples/008-rotating-moire/README.md) | Creating emergent bands from overlapping line grids and animating Java 2D rotations. |
 
 Tutorial and video links will be added as episodes are published.
 
