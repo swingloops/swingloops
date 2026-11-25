@@ -30,6 +30,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 006 | [Domino Spiral](examples/006-domino-spiral/README.md) | Spacing tiles along a spiral, staggering their start times, and easing each fall. |
 | 007 | [Fractal Tree Bloom](examples/007-fractal-tree-bloom/README.md) | Growing a recursive tree, easing branch growth, and adding a gentle sway. |
 | 008 | [Rotating Moiré](examples/008-rotating-moire/README.md) | Creating emergent bands from overlapping line grids and animating Java 2D rotations. |
+| 009 | [Starfield Warp](examples/009-starfield-warp/README.md) | Projecting depth onto a 2D canvas, drawing light trails, and fading recycled stars. |
 
 Tutorial and video links will be added as episodes are published.
 
