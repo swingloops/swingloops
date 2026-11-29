@@ -14,6 +14,8 @@ javac ParticleTextMorph.java
 java ParticleTextMorph
 ```
 
+![Particle Text Morph](preview.png)
+
 No build tools, external libraries, or image assets are required. Close the window to exit.
 
 ## How it works

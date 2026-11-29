@@ -19,6 +19,8 @@ javac RotatingMoire.java
 java RotatingMoire
 ```
 
+![Rotating Moiré](preview.png)
+
 Close the window to exit.
 
 ## Controls

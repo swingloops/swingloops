@@ -19,6 +19,8 @@ javac StarfieldWarp.java
 java StarfieldWarp
 ```
 
+![Starfield Warp](preview.png)
+
 Close the window to exit. The preferred drawing area is 450 × 800 pixels.
 
 ## How it works

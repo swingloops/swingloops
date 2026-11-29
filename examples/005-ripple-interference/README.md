@@ -14,6 +14,8 @@ javac RippleInterference.java
 java RippleInterference
 ```
 
+![Ripple Interference](preview.png)
+
 No external libraries or build tools are needed to run the animation. Close the window to exit.
 
 ## How it works

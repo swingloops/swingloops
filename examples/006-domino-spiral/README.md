@@ -14,6 +14,8 @@ javac DominoSpiral.java
 java DominoSpiral
 ```
 
+![Domino Spiral](preview.png)
+
 ## How it works
 
 Sine and cosine place the dominoes on a spiral. The program varies the angle step to keep neighboring tiles roughly 13 pixels apart. Each tile starts falling 65 milliseconds after the previous one. A smoothstep easing function controls the apparent tilt, while a Swing timer requests repaints.

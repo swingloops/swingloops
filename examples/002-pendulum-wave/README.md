@@ -21,6 +21,8 @@ javac PendulumWave.java
 java PendulumWave
 ```
 
+![Pendulum Wave](preview.png)
+
 Close the animation window to exit. Maven and Gradle are not required.
 
 The preferred drawing area is 540 × 960 pixels. If the window is too tall for your screen, change `new Dimension(540, 960)` to `new Dimension(405, 720)`. Resizing preserves the drawing's proportions.

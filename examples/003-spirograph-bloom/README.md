@@ -21,6 +21,8 @@ javac SpirographBloom.java
 java SpirographBloom
 ```
 
+![Spirograph Bloom](preview.png)
+
 The preferred drawing area is 540 × 960 pixels. For a smaller window, change it to 405 × 720. The drawing scales proportionally when resized.
 
 ## How it works

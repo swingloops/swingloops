@@ -21,6 +21,8 @@ javac NeonVortex.java
 java NeonVortex
 ```
 
+![Neon Vortex](preview.png)
+
 Close the window to exit.
 
 If the window is too tall for your screen, change the preferred dimensions in the constructor from `540, 960` to `405, 720`. The drawing scales proportionally when the window is resized.
