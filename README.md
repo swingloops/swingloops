@@ -32,6 +32,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 008 | [Rotating Moiré](examples/008-rotating-moire/README.md) | Creating emergent bands from overlapping line grids and animating Java 2D rotations. |
 | 009 | [Starfield Warp](examples/009-starfield-warp/README.md) | Projecting depth onto a 2D canvas, drawing light trails, and fading recycled stars. |
 | 010 | [Metaball Fusion](examples/010-metaball-fusion/README.md) | Summing scalar fields to create merging blobs and glowing threshold boundaries. |
+| 011 | [Particle Hourglass](examples/011-particle-hourglass/README.md) | Sampling triangular regions, staggering particle journeys, and clipping particles to a chamber. |
 
 Tutorial and video links will be added as episodes are published.
 

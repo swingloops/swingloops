@@ -12,7 +12,7 @@ javac MetaballFusion.java
 java MetaballFusion
 ```
 
-![Metalball Fusion](preview.png)
+![Metaball Fusion](preview.png)
 
 No external libraries or image assets are required. Close the window to exit.
 
