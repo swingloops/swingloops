@@ -1,6 +1,6 @@
 # Particle Hourglass
 
-**SwingLoops — Episode 011**
+**[SwingLoops — Episode 011](https://youtube.com/shorts/OsRYMJRmkyg)**
 
 Golden particles travel through a narrow neck and fill the lower chamber of a glowing hourglass. This is a scripted particle animation, not a granular physics simulation.
 
