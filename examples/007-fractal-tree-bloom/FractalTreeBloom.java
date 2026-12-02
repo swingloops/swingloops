@@ -29,10 +29,6 @@ public class FractalTreeBloom extends JPanel {
         super.removeNotify();
     }
 
-    private static double clamp(double value) {
-        return Math.max(0, Math.min(1, value));
-    }
-
     private static double smooth(double value) {
         return value * value * (3 - 2 * value);
     }
@@ -44,7 +40,7 @@ public class FractalTreeBloom extends JPanel {
             return;
         }
 
-        double local = smooth(clamp(growth - level));
+        double local = smooth(Math.clamp(growth - level, 0.0, 1.0));
         if (local <= 0) {
             return;
         }
@@ -97,7 +93,7 @@ public class FractalTreeBloom extends JPanel {
             double growth = Math.min(LEVELS, t * LEVELS / 7.5);
             double wind = Math.sin(2 * Math.PI * t / 6.0);
             double spread = Math.toRadians(25 + 3 * wind);
-            float fade = (float) (1 - clamp((t - 10) / 2));
+            float fade = (float) (1 - Math.clamp((t - 10) / 2, 0.0, 1.0));
 
             branch(g, WIDTH / 2.0, 685,
                     -Math.PI / 2 + 0.025 * wind,

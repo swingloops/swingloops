@@ -33,10 +33,6 @@ public class ParticleHourglass extends JPanel {
         super.removeNotify();
     }
 
-    private static double clamp(double u) {
-        return Math.max(0, Math.min(1, u));
-    }
-
     private static double ease(double u) {
         return u * u * (3 - 2 * u);
     }
@@ -54,7 +50,9 @@ public class ParticleHourglass extends JPanel {
 
             double t = ((System.nanoTime() - start) / 1e9) % CYCLE;
             // Fade before resetting the particle positions.
-            float alpha = (float) Math.min(clamp(t / .3), clamp(12 - t));
+            float alpha = (float) Math.min(
+                    Math.clamp(t / .3, 0.0, 1.0),
+                    Math.clamp(12 - t, 0.0, 1.0));
             g.setComposite(AlphaComposite.SrcOver.derive(alpha));
 
             Path2D chamber = new Path2D.Double();
@@ -72,7 +70,7 @@ public class ParticleHourglass extends JPanel {
                 sand.clip(chamber);
                 for (int i = 0; i < COUNT; i++) {
                     double launch = .6 + 7.5 * i / (COUNT - 1.0);
-                    double u = clamp((t - launch) / 1.15);
+                    double u = Math.clamp((t - launch) / 1.15, 0.0, 1.0);
                     double px, py;
                     if (u < .5) {
                         double blend = ease(u * 2);

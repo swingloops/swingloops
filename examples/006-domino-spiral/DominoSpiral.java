@@ -51,10 +51,6 @@ public class DominoSpiral extends JPanel {
         super.removeNotify();
     }
 
-    private static double clamp(double value) {
-        return Math.max(0, Math.min(1, value));
-    }
-
     private static Color tileColor(double progress) {
         return new Color(
                 57 + (int) (193 * progress),
@@ -88,7 +84,7 @@ public class DominoSpiral extends JPanel {
 
         double elapsed = (System.nanoTime() - startedAt) / 1e9;
         double t = elapsed % CYCLE;
-        double fade = t < 9 ? 1 : 1 - clamp(t - 9);
+        double fade = t < 9 ? 1 : 1 - Math.clamp(t - 9, 0.0, 1.0);
         Graphics2D g = (Graphics2D) graphics.create();
         try {
             g.setRenderingHint(RenderingHints.KEY_ANTIALIASING,
@@ -110,7 +106,7 @@ public class DominoSpiral extends JPanel {
             g.draw(track);
 
             for (int i = 0; i < COUNT; i++) {
-                double u = clamp((t - START - i * DELAY) / FALL);
+                double u = Math.clamp((t - START - i * DELAY) / FALL, 0.0, 1.0);
                 double progress = u * u * (3 - 2 * u);
                 Graphics2D tile = (Graphics2D) g.create();
                 try {

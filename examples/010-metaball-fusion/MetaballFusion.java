@@ -30,7 +30,7 @@ public class MetaballFusion extends JPanel {
     }
 
     private static double smooth(double a, double b, double x) {
-        double u = Math.max(0, Math.min(1, (x - a) / (b - a)));
+        double u = Math.clamp((x - a) / (b - a), 0, 1);
         return u * u * (3 - 2 * u);
     }
 
