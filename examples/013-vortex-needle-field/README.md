@@ -13,6 +13,8 @@ javac VortexNeedleField.java
 java VortexNeedleField
 ```
 
+![Vortex Needle Field](preview.png)
+
 No external dependencies are required. Close the window to exit.
 
 ## How it works
