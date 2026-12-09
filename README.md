@@ -34,6 +34,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 010 | [Metaball Fusion](examples/010-metaball-fusion/README.md) | Summing scalar fields to create merging blobs and glowing threshold boundaries. |
 | 011 | [Particle Hourglass](examples/011-particle-hourglass/README.md) | Sampling triangular regions, staggering particle journeys, and clipping particles to a chamber. |
 | 012 | [Breathing Cube Lattice](examples/012-breathing-cube-lattice/README.md) | Rotating 3D vertices, projecting wireframe cubes, and animating lattice spacing. |
+| 013 | [Vortex Needle Field](examples/013-vortex-needle-field/README.md) | Adding vector fields, orienting arrows with atan2, and mapping direction to color. |
 
 Tutorial and video links will be added as episodes are published.
 
