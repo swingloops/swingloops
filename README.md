@@ -35,6 +35,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 011 | [Particle Hourglass](examples/011-particle-hourglass/README.md) | Sampling triangular regions, staggering particle journeys, and clipping particles to a chamber. |
 | 012 | [Breathing Cube Lattice](examples/012-breathing-cube-lattice/README.md) | Rotating 3D vertices, projecting wireframe cubes, and animating lattice spacing. |
 | 013 | [Vortex Needle Field](examples/013-vortex-needle-field/README.md) | Adding vector fields, orienting arrows with atan2, and mapping direction to color. |
+| 014 | [Elastic Grid Lens](examples/014-elastic-grid-lens/README.md) | Warping grid coordinates with Gaussian falloff and sampling curved lines. |
 
 Tutorial and video links will be added as episodes are published.
 
