@@ -37,6 +37,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 013 | [Vortex Needle Field](examples/013-vortex-needle-field/README.md) | Adding vector fields, orienting arrows with atan2, and mapping direction to color. |
 | 014 | [Elastic Grid Lens](examples/014-elastic-grid-lens/README.md) | Warping grid coordinates with Gaussian falloff and sampling curved lines. |
 | 015 | [Rainbow Sort](examples/015-rainbow-sort/README.md) | Recording insertion-sort swaps and animating persistent bar identities between array states. |
+| 016 | [Bezier Light Painter](examples/016-bezier-light-painter/README.md) | Constructing quadratic Bezier curves with nested linear interpolation and animated guide points. |
 
 Tutorial and video links will be added as episodes are published.
 
