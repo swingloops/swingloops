@@ -39,6 +39,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 015 | [Rainbow Sort](examples/015-rainbow-sort/README.md) | Recording insertion-sort swaps and animating persistent bar identities between array states. |
 | 016 | [Bezier Light Painter](examples/016-bezier-light-painter/README.md) | Constructing quadratic Bezier curves with nested linear interpolation and animated guide points. |
 | 017 | [XOR Diamond](examples/017-xor-diamond/README.md) | Growing a Rule 90 fractal with boolean XOR and reflecting generations across a shared center row. |
+| 018 | [Christmas Light Tree](examples/018-christmas-light-tree/README.md) | Wrapping lights around a cone, simulating depth and looping snowfall for a Christmas special. |
 
 Tutorial and video links will be added as episodes are published.
 
