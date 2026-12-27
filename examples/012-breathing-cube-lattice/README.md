@@ -1,4 +1,4 @@
-# Breathing Cube Lattice
+# [Breathing Cube Lattice](https://kodejava.org/how-do-i-animate-a-rotating-cube-lattice-in-java-swing/)
 
 **[SwingLoops — Episode 012](https://youtube.com/shorts/WHLPd9h3qeg)**
 

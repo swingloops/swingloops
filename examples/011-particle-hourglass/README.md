@@ -1,4 +1,4 @@
-# Particle Hourglass
+# [Particle Hourglass](https://kodejava.org/how-do-i-animate-a-particle-hourglass-in-java-swing/)
 
 **[SwingLoops — Episode 011](https://youtube.com/shorts/OsRYMJRmkyg)**
 

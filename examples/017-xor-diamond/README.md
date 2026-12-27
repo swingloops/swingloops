@@ -1,4 +1,4 @@
-# XOR Diamond
+# [XOR Diamond](https://kodejava.org/how-do-i-animate-a-rule-90-fractal-in-java-swing/)
 
 **[SwingLoops — Episode 017](https://youtube.com/shorts/hf8chPxmSUo)**
 

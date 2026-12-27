@@ -1,6 +1,6 @@
-# Rotating Moiré
+# [Rotating Moiré](https://kodejava.org/how-do-i-create-an-animated-moire-pattern-in-java-swing/)
 
-**SwingLoops — Episode 008**
+**[SwingLoops — Episode 008](https://youtube.com/shorts/xNJpQjhrPPU)**
 
 Two layers of parallel lines create broad moving bands as one layer rotates. The bands emerge from the overlap; they are not drawn separately.
 
