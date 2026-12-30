@@ -41,6 +41,7 @@ Check each example's README for its tested JDK version. The first example was co
 | 017 | [XOR Diamond](examples/017-xor-diamond/README.md) | Growing a Rule 90 fractal with boolean XOR and reflecting generations across a shared center row. |
 | 018 | [Christmas Light Tree](examples/018-christmas-light-tree/README.md) | Wrapping lights around a cone, simulating depth and looping snowfall for a Christmas special. |
 | 019 | [Solar Eclipse](examples/019-solar-eclipse/README.md) | Cutting a crescent with Area.subtract(), easing the Moon through totality and animating a solar corona. |
+| 020 | [Midnight Flip](examples/020-midnight-flip/README.md) | Animating a New Year flip clock using clipped digits, cosine scaling and midnight rollover. |
 
 Tutorial and video links will be added as episodes are published.
 
